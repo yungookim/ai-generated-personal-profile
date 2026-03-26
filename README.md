@@ -24,12 +24,11 @@ Kim's career follows a consistent pattern: joining or founding companies that so
 | **Location** | Toronto / Richmond Hill, Ontario, Canada |
 | **Education** | University of Toronto |
 | **Personal Website** | yungookim.com (branded as "DYGK") |
-| **Personal Company** | KimY Tech Inc. |
 | **X/Twitter** | @dygk_0x1 (inactive — 0 posts since account creation in 2009) |
 | **LinkedIn** | linkedin.com/in/dave-y-k-9b730536 |
 | **Medium** | @dygk (no public posts found) |
 | **Instagram** | @dygk_ |
-| **Email (current)** | ****@dayforce.com (VP, Development) |
+| **Email (current)** | ****@******.com (VP, Development) |
 | **Interests** | Software engineering, management, AI, tennis, cats, reading/writing |
 
 ---
