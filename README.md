@@ -1,4 +1,4 @@
-auto-generated with https://github.com/mvanhorn/last30days-skill
+auto-generated
 not everything here is correct, but cool to see how ai looks at me.
 
 # Dave Y. Kim — Comprehensive Profile & Analysis
